@@ -1,4 +1,3 @@
-# exam_week_1
 
 A new Flutter project.
 
