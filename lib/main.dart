@@ -44,7 +44,7 @@ class ProfileScreen extends StatelessWidget {
                 padding: const EdgeInsets.all(24.0),
                 decoration: BoxDecoration(
                   color: Colors.white,
-                  borderRadius: BorderRadius.circular(16.0),
+                  borderRadius: BorderRadius.circular(18.0),
                   border: Border.all(
                       color: const Color(0xFFC847BA), width: 1),
                   boxShadow: [
@@ -66,13 +66,13 @@ class ProfileScreen extends StatelessWidget {
 
                     const SizedBox(height: 16),
 
-                    const Text("TOP MODEL SABBIR AHAMMED", //Name
+                    const Text("SABBIR AHAMMED (Founder)", //Name
                      textAlign: TextAlign.center,
                       style: TextStyle(
 
                         fontSize: 24,
                       fontWeight: FontWeight.bold,
-                      color: Color(0xFFA81616),
+                      color: Color(0xFF000000),
                     ),
                     ),
 
@@ -92,7 +92,7 @@ class ProfileScreen extends StatelessWidget {
                       style: TextStyle(
                         color: Color(0xFF64748B),
                         fontSize: 15,
-                        fontWeight: FontWeight.w500,
+                        fontWeight: FontWeight.w600,
                         height: 1.4,
                       ),
                     ),
