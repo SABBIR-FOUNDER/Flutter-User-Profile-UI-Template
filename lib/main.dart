@@ -254,8 +254,8 @@ class ProfileScreen extends StatelessWidget {
 class _InterestCard extends StatelessWidget{
   final String imageUrl;
   final String title;
-  final String description,
-  final ViodCallback onPressed;
+  final String description;
+  final VoidCallback onPressed;
   
   const _InterestCard({
     required this.imageUrl,
@@ -271,9 +271,61 @@ class _InterestCard extends StatelessWidget{
        borderRadius: BorderRadius.circular(12.0),
        border:  Border.all(color: const Color(0xFFE2E8F0), width: 1),
      ),
+     child: Padding(
+         padding:const EdgeInsets.all(10),
+       child: Column(
+         crossAxisAlignment: CrossAxisAlignment.start,
+         children: [
+           ClipRRect(
+             borderRadius: BorderRadius.circular(8.0),
+             child: Image.network(
+               imageUrl,
+               height: 100,
+               width: double.infinity,
+               fit: BoxFit.cover,
+             ),
+           ),
+           
+           const SizedBox(height: 12),
+           Text(
+             title,
+             style: const TextStyle(
+               color: Color(0xFF1E293B),
+                 fontSize: 16,
+                 fontWeight: FontWeight.bold,
+             ),
+           ),
+           //De eee double s
+           SizedBox(
+             height: 36,
+             child: Text(
+               description,
+               style: const TextStyle(
+                 color: Color(0xFF64748B),
+                 fontSize: 12,
+                 height:1.3,
+               ),
+               maxLines: 2,
+               overflow: TextOverflow.ellipsis,
+             ),
+           ),
+           const SizedBox(height: 12),
+
+           //But on on and on
+           SizedBox(
+             width:
+           )
+
+         ],
+
+
+       ),
+
+
+     ),
      
      
-   )
+   );
     
     
   }
