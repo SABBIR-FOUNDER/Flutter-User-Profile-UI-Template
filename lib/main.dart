@@ -98,12 +98,12 @@ class ProfileScreen extends StatelessWidget {
                     ),
 
                     //Devider Line
-                    const SizedBox(height: 20),
+                    const SizedBox(height: 14),
                     const Divider(color: Color(0x40B6B6D3), thickness: 2),
-                    const SizedBox(height: 30),
+                    const SizedBox(height: 20),
                     //Contact Information
                     Align(
-                      alignment: Alignment.center,
+                      alignment: Alignment.centerLeft,
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
@@ -122,29 +122,83 @@ class ProfileScreen extends StatelessWidget {
                                 fontSize: 14,
                               ),
                               ),
-
                             ],
-
-                          )
-
-
-
+                          ),
+                          SizedBox( height: 10),
+                          Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Icon(Icons.phone,
+                                  size: 20,
+                                  color: Color(0xFF334155)
+                              ),
+                              SizedBox(width: 12),
+                              Text ("+44 77 08XXXXXX",
+                              style: TextStyle(
+                                color: Colors.black,
+                                fontSize: 14,
+                              ),
+                              ),
+                            ],
+                          ),
                         ],
-
                       ),
+                    ),
+                    const SizedBox(height: 20), //Creating space For Follow Button
+                    Row(
+                      children: [
+                        Expanded(
+                        child: ElevatedButton(
 
+                            onPressed: (){},
+                          style: ElevatedButton.styleFrom(
+                            backgroundColor: const Color(0xFF0066FF),
+                            elevation: 0,
+                            padding: const EdgeInsets.symmetric(vertical: 12),
+                            shape: RoundedRectangleBorder(
+                              borderRadius: BorderRadiusGeometry.circular(8.0),
+                            ),
+                          ),
+                          child: const Text("Follow",
+                          style: TextStyle(
+                            color: Colors.white,
+                            fontSize: 15,
+                            fontWeight: FontWeight.w600,
+                          ),
+                          ),
+                        ),
+                        ),
 
+                        const SizedBox(height: 12),
+                        Expanded(
+                          child: OutlinedButton(
+                            onPressed: (){},
+                            style: OutlinedButton.styleFrom(
+                              backgroundColor: Colors.white,
+                              padding: const EdgeInsets.symmetric(vertical: 12),
+                              side: const BorderSide(color: Color(0xFFCBD5E1)),
+                              shape: RoundedRectangleBorder(
+                                borderRadius: BorderRadiusGeometry.circular(8.0),
+                              ),
+                            ),
+                            child: const Text(
+                              "Message",
+                              style: TextStyle(
+                                color: Color(0xFF1E293B),
+                                fontSize: 15,
+                                fontWeight: FontWeight.w600,
+                              ),
+                            ),
+                          ),
 
-                    )
-
-
-
-                  ]
-
-
+                        ),
+                      ],
+                    ),
+                  ],
                 ),
-
               ),
+
+              const SizedBox(height: 24),
 
 
 
