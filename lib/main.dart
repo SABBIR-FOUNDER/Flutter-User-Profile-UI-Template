@@ -36,9 +36,9 @@ class ProfileScreen extends StatelessWidget {
       body: SafeArea(
         child: SingleChildScrollView(
           padding: const EdgeInsets.symmetric(
-              horizontal: 16.0, vertical: 24.0),
+              horizontal: 16.0, vertical: 16.0),
           child: Column(
-            children: [ //Main Prifile View],
+            children: [ //Main Profile View],
               Container(
                 width: double.infinity,
                 padding: const EdgeInsets.all(24.0),
@@ -46,7 +46,7 @@ class ProfileScreen extends StatelessWidget {
                   color: Colors.white,
                   borderRadius: BorderRadius.circular(18.0),
                   border: Border.all(
-                      color: const Color(0xFFC847BA), width: 1),
+                      color: const Color(0xFFD88FC9), width: 1),
                   boxShadow: [
                     BoxShadow(
                         color: Colors.black.withOpacity(0.04),
@@ -54,7 +54,7 @@ class ProfileScreen extends StatelessWidget {
                       offset: const Offset(0, 4),
                       blurStyle: BlurStyle.normal,
                     ),
-                  ]
+                  ],
                 ),
                 child: Column( //This is for profile Image
                   children: [
