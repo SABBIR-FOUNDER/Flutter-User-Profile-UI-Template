@@ -225,9 +225,9 @@ class ProfileScreen extends StatelessWidget {
                 children: [ //Wild card number 1
                   Expanded(
                     child: _InterestCard(
-                      imageUrl:"https://drive.google.com/file/d/1ydPIX5tG3iQArcYF8xV6KDhx5sczCuHv/view?usp=sharing",
-                      title: "Bodybuilding",
-                      description: "I like Bodybuilding and always maintain a healthy diet",
+                      imageUrl:"https://scontent.fdac41-2.fna.fbcdn.net/v/t39.30808-6/467993326_535769862698521_5609609772775628891_n.jpg?stp=dst-jpg_tt6&cstp=mx958x960&ctp=s958x960&_nc_cat=103&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=eNoUhwW9RP8Q7kNvwGsWyvd&_nc_oc=AdqvVeVpEl6JPGLIsdvDHsP6KtK5RV6Adv7KXHu4hmFTu4Igm46B6Z-J3FV152u3Udc&_nc_zt=23&_nc_ht=scontent.fdac41-2.fna&_nc_gid=8PpgwcDgzbeXKbx8LwaTfg&_nc_ss=7b2a8&oh=00_AQFInOIUOCoSfJTpHC4n_mjyYjMhyUxieIvI3YQ73dVnIg&oe=6A7A9078",
+                      title: "Modeling",
+                      description: "Champion Title Holder 'Top Model Bangladesh 2022'",
                       onPressed: (){},
                     ),
                   ),
@@ -313,8 +313,28 @@ class _InterestCard extends StatelessWidget{
 
            //But on on and on
            SizedBox(
-             width:
-           )
+             width: double.infinity,
+             child: ElevatedButton(
+                 onPressed: onPressed,
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: const Color(0xFFF1F5F9),
+                  elevation: 0,
+                  padding: const EdgeInsets.symmetric(vertical: 8),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(6.0),
+                  ),
+                ),
+               child: const Text(
+                 "View More and More",
+                 style: TextStyle(
+                   color: Color(0xFF0066FF),
+                   fontSize: 13,
+                   fontWeight: FontWeight.w600,
+                 ),
+               ),
+             ),
+             
+           ),
 
          ],
 
