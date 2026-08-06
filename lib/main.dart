@@ -178,7 +178,7 @@ class ProfileScreen extends StatelessWidget {
                               padding: const EdgeInsets.symmetric(vertical: 12),
                               side: const BorderSide(color: Color(0xFFCBD5E1)),
                               shape: RoundedRectangleBorder(
-                                borderRadius: BorderRadiusGeometry.circular(8.0),
+                                borderRadius: BorderRadius.circular(8.0),
                               ),
                             ),
                             child: const Text(
@@ -198,20 +198,88 @@ class ProfileScreen extends StatelessWidget {
                 ),
               ),
 
-              const SizedBox(height: 24),
-
-
-
+              const SizedBox(height: 24), //Lower Section Starts here
+              Row(
+                children: [
+                  Expanded(child: Divider(color: Color(0xDBCBD5E1),thickness: 1),
+                  ),
+                  Padding(
+                    padding: EdgeInsets.symmetric(horizontal: 16.0),
+                    child: Text(
+                      "Interests",
+                      style: TextStyle(
+                        color: Color(0xFF1E293B),
+                        fontSize: 18,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                  ),
+                  
+                  Expanded(
+                      child: Divider(color: Color(0xFFCBD5E1),thickness: 1),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 19), //Double Card Section
+              Row(
+                children: [ //Wild card number 1
+                  Expanded(
+                    child: _InterestCard(
+                      imageUrl:"https://drive.google.com/file/d/1ydPIX5tG3iQArcYF8xV6KDhx5sczCuHv/view?usp=sharing",
+                      title: "Bodybuilding",
+                      description: "I like Bodybuilding and always maintain a healthy diet",
+                      onPressed: (){},
+                    ),
+                  ),
+                  const SizedBox( width: 12), //Card number 2
+                  Expanded(
+                      child: _InterestCard(
+                        imageUrl:
+                          "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRY-N7DUC5H0mh4y_dgMTNOXaOOEEJZfBS_4V8im0sS2ECoVXFzotsIrU&s=10",
+                        title: "App Development",
+                          description: "Brining Ideas to Life!",
+                          onPressed: (){},
+                      ),
+                  ),
+                ],
+              ),
             ],
           ),
-
         ),
       ),
-
-
     );
   }
+}
 
+class _InterestCard extends StatelessWidget{
+  final String imageUrl;
+  final String title;
+  final String description,
+  final ViodCallback onPressed;
+  
+  const _InterestCard({
+    required this.imageUrl,
+    required this.title,
+    required this.description,
+    required this.onPressed,
+});
+  @override
+  Widget build(BuildContext context) {
+   return Container(
+     decoration: BoxDecoration(
+       color: Colors.white,
+       borderRadius: BorderRadius.circular(12.0),
+       border:  Border.all(color: const Color(0xFFE2E8F0), width: 1),
+     ),
+     
+     
+   )
+    
+    
+  }
+  
+  
+  
 }
 
 
