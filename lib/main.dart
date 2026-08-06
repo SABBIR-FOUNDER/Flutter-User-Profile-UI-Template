@@ -156,7 +156,7 @@ class ProfileScreen extends StatelessWidget {
                             elevation: 0,
                             padding: const EdgeInsets.symmetric(vertical: 12),
                             shape: RoundedRectangleBorder(
-                              borderRadius: BorderRadiusGeometry.circular(8.0),
+                              borderRadius: BorderRadius.circular(8.0),
                             ),
                           ),
                           child: const Text("Follow",
@@ -169,7 +169,7 @@ class ProfileScreen extends StatelessWidget {
                         ),
                         ),
 
-                        const SizedBox(height: 12),
+                        const SizedBox(width: 12),
                         Expanded(
                           child: OutlinedButton(
                             onPressed: (){},
@@ -337,7 +337,6 @@ class _InterestCard extends StatelessWidget{
            ),
 
          ],
-
 
        ),
 
